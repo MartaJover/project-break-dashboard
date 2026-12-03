@@ -76,7 +76,9 @@
     }
 
     body{
-        background-image: url("./images/william-croucher-Xw5-00yqs7I-unsplash.jpg");
+        background-image: url("./images/imagen-2.jpg");
+        background-color: purple;
+        background-blend-mode: screen;
         background-size: cover;
         background-position: center;
     }
@@ -90,6 +92,9 @@
       }
 
     main {
+        display: flex;
+        align-items: center;
+        justify-content: center;
         margin: 0 auto;
         padding: var(--spacing-2xl) var(--spacing-lg);
         color: var(--primary);
@@ -106,6 +111,11 @@
         text-align: center;
     }
 
+    footer a{
+        font-size: var(--fs-4xl);
+        text-decoration: none;
+    }
+
     h1{
         font-size: var(--fs-5xl);
         font-weight: var(--font-black);
@@ -113,4 +123,32 @@
     }
     p{
         color: var(--primary);
+    }
+
+    .clock-card {
+        width: min(465px, calc(100%-2rem));
+        padding: var(--spacing-2xl) var(--spacing-lg);
+        box-sizing: border-box;
+        background-color: var(--primary);
+        border-radius: var(--radius-xl);
+        box-shadow: var(--shadow-xl);
+        text-align: center;
+    }
+    .clock-card p{
+        display: none;
+    }
+
+    #digital-clock {
+        color: var(--white);
+        font-size: var(--fs-5xl);
+        font-weight: var(--font-light);
+        line-height: 1.1;
+    }
+
+    #fecha-hoy{
+        margin-top: var(--spacing-sm);
+        color: var(--white);
+        font-size: var(--fs-lg);
+        letter-spacing: 0.12rem;
+        text-transform: uppercase;
     }
