@@ -1,10 +1,10 @@
 import { footer, header} from "../templates/template.js";
-import { mostrarFecha } from "./digitalClock.js";
+import {startTime, showDate} from "./digitalClock.js";
 
 const cajaFooter = document.querySelector("footer")
 const cajaHeader = document.querySelector("header")
-const cajaFecha = document.querySelector("#fecha")
+const cajaFecha = document.querySelector("#digital-clock")
 
 cajaFooter.innerHTML = footer
 cajaHeader.innerHTML = header
-cajaFecha.innerHTML = mostrarFecha
+cajaFecha = startTime
