@@ -1,9 +1,11 @@
-const fecha = new Date
+const fecha = new Date()
 console.log(fecha)
 
-function mostrarFecha(){
-    return `${fecha}`
-}
-console.log(mostrarFecha())
+const mostrarFecha =
+`
+    <div>
+        <p>${fecha}</p>
+    </div>
+`
 
-export default mostrarFecha
+export {mostrarFecha}

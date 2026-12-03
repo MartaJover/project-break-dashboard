@@ -1,3 +1,10 @@
+const header = 
+    `
+    <nav>
+        <a href="./index.html">🏠</a>
+    </nav>
+    `
+
 const footer = 
 `
 <nav>
@@ -8,4 +15,4 @@ const footer =
 </nav>
 `
 
-export {footer}
+export {footer, header}
