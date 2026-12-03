@@ -39,7 +39,4 @@ function showDate(){
     document.querySelector("#fecha-hoy").innerHTML = dia + "/" + mes + "/" + año
 }
 
-startTime()
-showDate()
-
 export {startTime, showDate}
