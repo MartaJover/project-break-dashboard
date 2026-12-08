@@ -7,24 +7,38 @@ const caracteres = mayusculas.concat(minusculas, numeros, simbolos)
 
 console.log(caracteres)
 
-let tamanoContrasena = document.querySelector("#key-generator-input")
+//tamanoContrasena.addEventListener("input", () => {
+//  let longitud = Number(tamanoContrasena.value)
+
+//  console.log(nuevaContrasena(longitud))
+//})
+function widgetSetup() {
+  let tamanoContrasena = document.querySelector("#key-generator-input")
+  const botonGenerar = document.querySelector("#generar-contrasena")
+  botonGenerar.addEventListener("click", () =>{
+  const longitud = Number(tamanoContrasena.value)
+  mostrarContrasena(longitud)
+})
+}
 
 function nuevaContrasena(longitud) {
   let contrasena = ""
-
   for (let i=0; i<longitud; i++) {
     const indice = Math.floor(Math.random() * caracteres.length)
-    contrasena += contrasena[indice]
+    contrasena += caracteres[indice]
   }
 
   return contrasena
 }
 
-tamanoContrasena.addEventListener("input", () => {
-  const longitud = Number(tamanoContrasena.value)
+function mostrarContrasena(longitud){
+  const contenedorContrasena = document.querySelector("#mostrar-contrasena")
+  if(!contenedorContrasena) return
+  contenedorContrasena.innerHTML = `
+    <h3>Nueva contaseña:</h3>
+    <p>${nuevaContrasena(longitud)}</p>
+  `
 
-  console.log(nuevaContrasena(longitud))
-})
+}
 
-nuevaContrasena()
-console.log(nuevaContrasena())
+export {widgetSetup, nuevaContrasena, mostrarContrasena}

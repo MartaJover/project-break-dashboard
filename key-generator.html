@@ -8,15 +8,26 @@
     <title>Generador de contraseñas</title>
     <script type="module" src="./js/main.js"></script>
 </head>
-<body>
+<body class="photo-page password-page">
     <header></header>
     <main>
-        <div id="key-generator">
-            <label for="key-generator-input">Tamaño contraseña (12-50)</label>
-            <input type="number" id="key-generator-input" name="numero-caracteres" min="12" max="50" />
+        <div id="key-widget">
+            <h2>Crea tu contraseña segura 🔒</h2>
+            <div id="key-generator" class="key-card">
+                <div>
+                    <label for="key-generator-input">Tamaño contraseña (12-50)</label>
+                    <input type="number" id="key-generator-input" name="numero-caracteres" min="12" max="50" />
+                </div>
+                <div>
+                    <button type="button" id="generar-contrasena" class="btn-submit">Generar contraseña</button>
+                </div>
+                <div id="mostrar-contrasena">
+
+                </div>
+            </div>
         </div>
+        
     </main>
     <footer></footer>
-    <script src="./js/keyGenerator.js"></script>
 </body>
 </html>
