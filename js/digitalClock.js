@@ -39,4 +39,11 @@ function showDate(){
     document.querySelector("#fecha-hoy").innerHTML = dia + "/" + mes + "/" + año
 }
 
+function mensajeReloj(){
+    let today = new Date()
+    let h = today.getHours()
+    let m = today.getMinutes()
+    
+}
+
 export {startTime, showDate}
