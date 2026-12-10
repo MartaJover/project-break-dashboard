@@ -5,12 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="./styles.css">
-    <title>Document</title>
+    <title>Short list</title>
     <script type="module" src="./js/main.js"></script>
 </head>
 <body class="photo-page">
     <header></header>
-    <main></main>
+    <main>
+        <div id="links-widget">
+            <h2>Añade tu enlace de interés 🔗</h2>
+            <div id="links-card">
+                <div class="input-enlace">
+                    <label for="url-name">Nombre de tu enlace</label>
+                    <input type="text" name="url" id="url-name">
+                </div>
+                <div class="input-enlace">
+                    <label for="url">Aquí tu enlace</label>
+                    <input type="url" name="url" id="url">
+                </div>
+                <button id="añadir-enlace">Añadir enlace</button>
+                <div id="new-link">
+
+                </div>
+            </div>
+        </div>
+    </main>
     <footer></footer>
 </body>
 </html>

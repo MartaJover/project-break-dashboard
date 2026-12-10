@@ -126,6 +126,11 @@
         font-weight: var(--font-black);
         color: var(--primary);
     }
+
+    h2{
+        color: var(--white);
+    }
+
     p{
         color: var(--primary);
     }
@@ -324,6 +329,16 @@
         text-align: left;
         background: transparent;
         box-shadow: none;
+     }
+
+     #links-card{
+        display: flex;
+        flex-direction: column;
+     }
+
+     .input-enlace{
+        display: flex;
+        flex-direction: row;
      }
 
      @media (max-width: 768px) {
