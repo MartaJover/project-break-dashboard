@@ -143,6 +143,11 @@
         display: none;
     }
 
+    .clock-card #mensaje-reloj {
+        color: var(--white);
+        padding: var(--spacing-sm);
+    }
+
     .key-card {
         width: min(465px, calc(100%-2rem));
         padding: var(--spacing-2xl) var(--spacing-lg);

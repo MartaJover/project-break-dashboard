@@ -5,6 +5,7 @@ function creatWidgetReloj() {
             <p>Son las...</p>
             <div id="digital-clock"></div>
             <div id="fecha-hoy"></div>
+            <div id="mensaje-reloj"></div>
         </div>
     `
 }
