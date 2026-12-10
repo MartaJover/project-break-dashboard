@@ -32,6 +32,7 @@
     --fs-3xl: 1.875rem;
     --fs-4xl: 2.25rem;
     --fs-5xl: 3rem;
+    --fs-6xl: 5rem;
   
     /* Espaciado */
     --spacing-xs: 0.5rem;
@@ -154,7 +155,7 @@
 
     #digital-clock {
         color: var(--white);
-        font-size: var(--fs-5xl);
+        font-size: var(--fs-6xl);
         font-weight: var(--font-light);
         line-height: 1.1;
     }
@@ -236,6 +237,19 @@
 
      .dashboard-page #key-widget {
         grid-area: links;
+        width: min(25rem, calc(100% - 2rem));
+        padding: var(--spacing-md);
+        background-color: var(--primary);
+        border-radius: var(--radius-xl);
+     }
+
+     .dashboard-page #key-widget h2{
+        margin: 0 0 var(--spacing-md);
+        padding-bottom: var(--spacing-sm);
+        color: var(--white);
+        font-size: var(--fs-base);
+        font-weight: var(--font-regular);
+        border-bottom: 1px solid var(--secondary);
      }
 
      .dashboard-page .dashboard-panel {
@@ -250,6 +264,14 @@
      .dashboard-page .clock-card {
         width: 100%;
         padding: 0;
+        background: transparent;
+        box-shadow: none;
+     }
+
+     .dashboard-page .key-card {
+        width: 100%;
+        padding: 0;
+        text-align: left;
         background: transparent;
         box-shadow: none;
      }
@@ -269,6 +291,8 @@
      .clock-page .clock-card {
         width: min(29rem, calc(100% - 2rem));
         padding: var(--spacing-xl) var(--spacing-lg);
+        background-color: transparent;
+        box-shadow: none;
      }
 
      .password-page #key-widget {

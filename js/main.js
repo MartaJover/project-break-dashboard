@@ -3,6 +3,9 @@ import {startTime, showDate} from "./digitalClock.js";
 import numeroRandom from "./backgroundGenerator.js";
 import {creatWidgetReloj, crearWidgetContrasena} from "./crearWidget.js";
 import { widgetSetup } from "./keyGenerator.js";
+import cambiarFondo from "./backgroundGenerator.js";
+
+cambiarFondo()
 
 const cajaFooter = document.querySelector("footer")
 const cajaHeader = document.querySelector("header")
