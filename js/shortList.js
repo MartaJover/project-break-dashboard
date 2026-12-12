@@ -3,12 +3,11 @@ let url = document.querySelector("#url")
 
 function createLink(){
     const botonAñadir = document.querySelector("#añadir-enlace")
-
     const guardados = localStorage.getItem("enlaces")
     const enlaces = guardados ? JSON.parse(guardados) : []
 
     enlaces.forEach(enlace => {
-        const htmlEnlace = `<a href="${enlace.url}">${enlace.nombre}</a>`
+        const htmlEnlace = `<a href="${enlace.url}" target="_blank">${enlace.nombre}</a>`
         document.querySelector("#new-link").insertAdjacentHTML("beforeend", htmlEnlace);
     })
 

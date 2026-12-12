@@ -28,4 +28,24 @@ function crearWidgetContrasena() {
     `
 }
 
-export {creatWidgetReloj, crearWidgetContrasena}
+function crearWidgetLinks() {
+    return `
+        <h2>Añade tu enlace de interés 🔗</h2>
+        <div id="links-card">
+            <div class="input-enlace">
+                <label for="url-name">Nombre de tu enlace</label>
+                <input type="text" name="url-name" id="url-name">
+            </div>
+            <div class="input-enlace">
+                <label for="url">Aquí tu enlace</label>
+                <input type="url" name="url" id="url">
+            </div>
+            <button id="añadir-enlace">Añadir enlace</button>
+            <div id="new-link">
+
+            </div>
+        </div>
+    `
+}
+
+export {creatWidgetReloj, crearWidgetContrasena, crearWidgetLinks}

@@ -1,7 +1,7 @@
 import { footer, header} from "../templates/template.js";
 import {startTime, showDate, mensajeReloj} from "./digitalClock.js";
 import numeroRandom from "./backgroundGenerator.js";
-import {creatWidgetReloj, crearWidgetContrasena} from "./crearWidget.js";
+import {creatWidgetReloj, crearWidgetContrasena, crearWidgetLinks} from "./crearWidget.js";
 import { widgetSetup } from "./keyGenerator.js";
 import cambiarFondo from "./backgroundGenerator.js";
 import createLink from "./shortList.js";
@@ -13,7 +13,7 @@ const cajaHeader = document.querySelector("header")
 
 let widgetReloj = document.querySelector("#clock-widget")
 let widgetContrasena = document.querySelector("#key-widget")
-let newLink = document.querySelector("#new-link")
+let widgetLinks = document.querySelector("#links-widget")
 
 if(widgetReloj){
     widgetReloj.innerHTML = creatWidgetReloj()
@@ -27,7 +27,8 @@ if(widgetContrasena){
     widgetSetup()
 }
 
-if(newLink){
+if(widgetLinks){
+    widgetLinks.innerHTML = crearWidgetLinks()
     createLink()
 }
 
