@@ -209,7 +209,12 @@
       }
      #mostrar-contrasena h3, p{
         color: var(--white);
-     } 
+     }
+
+     #mostrar-contrasena p {
+        max-width: 100%;
+        overflow-wrap: anywhere;
+     }
      
      .dashboard-page {
         background-image: 
@@ -318,13 +323,18 @@
         box-shadow: none;
      }
 
+     .password-page main {
+        padding-block: var(--spacing-md);
+     }
+
      .password-page #key-widget {
-        width: min(25rem, calc(100% - 2rem));
+        width: min(var(--card-max-width), 100%);
         padding: var(--spacing-md);
         color: var(--white);
         background: var(--primary);
         border-radius: var(--radius-xl);
         box-shadow: var(--shadow-xl);
+        box-sizing: border-box;
      } 
 
      .password-page #key-widget h2 {
@@ -342,6 +352,10 @@
         text-align: left;
         background: transparent;
         box-shadow: none;
+     }
+
+     .password-page footer {
+        padding-block: var(--spacing-sm);
      }
 
      #links-card{
