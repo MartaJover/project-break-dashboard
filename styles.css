@@ -79,6 +79,7 @@
         color: var(--dark);
         font-family: 'Roboto', sans-serif;
         min-height: 100vh;
+        min-height: 100dvh;
     }
 
     body{
@@ -241,6 +242,8 @@
             "password links";
         gap: var(--spacing-md);
         align-content: center;
+        padding-block: var(--spacing-sm);
+        row-gap: var(--spacing-sm);
      }
 
      .dashboard-page #clock-widget {
