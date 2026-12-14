@@ -516,6 +516,23 @@
     cursor: pointer;
    }
 
+   @media (max-width: 576px) {
+    .clock-page main {
+        padding: var(--spacing-md) var(--spacing-sm);
+    }
+    .clock-page .clock-card {
+        width: 100%;
+        padding: var(--spacing-md) var(--spacing-sm);
+    }
+    .clock-page #digital-clock {
+        font-size: clamp(var(--fs-3xl), 16vw, var(--fs-6xl));
+    }
+    .clock-page #fecha-hoy {
+        font-size: var(--fs-sm);
+        letter-spacing: normal;
+    }
+   }
+
    @media (max-width: 768px) {
     .dashboard-page main {
         grid-template-columns: minmax(0, 1fr);
