@@ -48,4 +48,20 @@ function crearWidgetLinks() {
     `
 }
 
-export {creatWidgetReloj, crearWidgetContrasena, crearWidgetLinks}
+function crearWidgetWeather() {
+    return `
+        <h2 id="weather-location">Estación meteorológica</h2>
+        <h3 id="weather-condition">Condiciones</h3>
+        <div id="condiciones">
+            <img id="weather-icon" alt="Icono del tiempo">
+            <p id="weather-temperature"></p>
+            <p>Precipitación: <span id="weather-precipitation"></span> mm</p>
+            <p>Humedad: <span id="weather-humidity"></span>%</p>
+            <p>Viento: <span id="weather-wind"></span> km/h</p>
+        </div>
+        <h3>Previsión por horas</h3>
+        <div id="hourly-forecast"></div>
+    `
+}
+
+export {creatWidgetReloj, crearWidgetContrasena, crearWidgetLinks, crearWidgetWeather}
