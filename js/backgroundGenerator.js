@@ -1,11 +1,4 @@
-//function numeroRandom(){
-//    let numero = Math.floor(Math.random() * 10)
-//    return numero
-//}
-//console.log(Math.floor(Math.random() * 10))
-//numeroRandom()
-//export default numeroRandom
-
+// Array de imágenes con todos los fondos
 const fondos = [
     "imagen-1.jpg",
     "imagen-2.jpg",
@@ -19,13 +12,17 @@ const fondos = [
     "imagen-10.jpg",
   ];
 
+// Definimos la variable donde guardaremos la imagen de fondo
 let fondoActual
 
 export default function cambiarFondo() {
+    // Los fondos disponibles serán aquellos distintos al que se está usando
     const disponibles = fondos.filter(fondo => fondo !== fondoActual) 
+    // Número aleatorio entre el 1 y el 10 porque hay 10 imágenes
     const indice = Math.floor(Math.random() * disponibles.length);
-    fondoActual = disponibles[indice];
 
+    fondoActual = disponibles[indice];
+    // Overlay para que se vea mejor el contenido encima
     document.body.style.backgroundImage = `
     linear-gradient(var(--overlay-dark), var(--overlay-dark)),
     url("./images/${fondoActual}")`;

@@ -1,19 +1,29 @@
+// Para siempre tener dos dígitos
 function checkTime(i){
     if(i<10){
-        // add 0 before i
+        // añadir 0 antes de 1
         i = "0" + i;
     }
     return i
 }
 
 function startTime(){
+    // Obtener fecha y hora completas
     let today = new Date()
+
+    // Obtener horas, minutos y segundos a partir de Date()
     let h = today.getHours()
     let m = today.getMinutes()
     let s = today.getSeconds()
+
+    // Minutos y segundos con dos dígitos
     m = checkTime(m)
     s = checkTime(s)
+
+    // Encuentra el div y completa el html
     document.querySelector("#digital-clock").innerHTML = h + ":" + m + ":" + s
+    
+    // Actualiza cada medio segundo
     let timeout
     timeout
      = setTimeout(function() {
@@ -21,9 +31,10 @@ function startTime(){
     }, 500)
 }
 
+// Para siempre tener dos dígitos
 function checkDate(i){
     if(i<10){
-        // add 0 before i
+        // añadir 0 antes de 1
         i = "0" + i;
     }
     return i
@@ -41,8 +52,12 @@ function showDate(){
 
 function mensajeReloj(){
     let today = new Date()
+
+    // Volvemos a definir las variables porque al estar definidas dentro de las funciones no se pueden reutilizar
     let h = today.getHours()
     let m = today.getMinutes()
+
+    // Pasamos horas a minutos para que sea más fácil de calcular
     let minutosTotales = h * 60 + m
     let mensaje
     switch (true) {
@@ -68,6 +83,7 @@ function mensajeReloj(){
             mensaje = "Buenas noches, es hora de pensar en parar y descansar";
             break;
     }
+    // Rellena el espacio del mensaje con el texto mensaje
     document.querySelector("#mensaje-reloj").textContent = mensaje;
 }
 
